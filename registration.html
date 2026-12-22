@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest Registration</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f1eefc; color: #222; line-height: 1.5; }
+    main { max-width: 480px; margin: 30px auto; background: white; padding: 25px 30px; border-top: 6px solid #5b3db5; }
+    h1 { color: #5b3db5; }
+    input[type=text], input[type=email], input[type=tel], input[type=date], select {
+      width: 100%; box-sizing: border-box; padding: 8px; margin: 4px 0 14px; }
+    button { padding: 9px 22px; margin-right: 8px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <!-- Practical 2: Online Event Registration Page -->
+  <main>
+    <h1>College TechFest 2027</h1>
+    <p>TechFest is our college's technical event where students can take part in coding,
+       quiz and project competitions. Fill in the form below to register.</p>
+
+    <form onsubmit="alert('Registration submitted successfully!'); this.reset(); return false;">
+      <label for="name">Participant Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="10 digit mobile number"
+             pattern="[0-9]{10}" maxlength="10" title="Enter exactly 10 digits" required>
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob" max="2026-12-31" required>
+
+      <label for="category">Event Category</label>
+      <select id="category" name="category" required>
+        <option value="">-- Select an event --</option>
+        <option value="coding">Coding Competition</option>
+        <option value="quiz">Technical Quiz</option>
+        <option value="web">Web Designing</option>
+        <option value="project">Project Exhibition</option>
+      </select>
+
+      <p>
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I accept the event terms and conditions.</label>
+      </p>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </main>
+</body>
+</html>
